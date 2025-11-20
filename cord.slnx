@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="cord.client/cord.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="cord.Server/cord.Server.csproj" />
+</Solution>
